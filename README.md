@@ -137,3 +137,7 @@ MIT License - See LICENSE file for details
 ---
 
 **⭐ Star this repo if you find it useful!**
+
+## GMP AI Skills
+
+Deterministic GMP statistics engine, handwritten batch-record OCR review agent, and guideline-monitor / SOP gap / critic agents: see [`gmp-ai-skills/`](gmp-ai-skills/).

@@ -1,0 +1,32 @@
+{
+  "tool": "gmp_stats",
+  "version": "0.1.0",
+  "analysis": "stability poolability",
+  "run_at_utc": "2026-12-11T07:58:15+00:00",
+  "inputs": [
+    {
+      "file": "examples/stability.csv",
+      "sha256": "d12b1b89b113fe03e67c44fb2c0aac89695f8f0d597e9b26b858e32a4744ef3a"
+    }
+  ],
+  "parameters": {
+    "time": "month",
+    "value": "assay",
+    "batch": "batch"
+  },
+  "result": {
+    "batches": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "n": 21,
+    "p_slope": 0.0012364352146535529,
+    "p_intercept": 0.4889753994262389,
+    "alpha_pool": 0.25,
+    "decision": "separate slopes and intercepts (do not pool)",
+    "pooled_intercept": 100.30311377245505,
+    "pooled_slope": -0.20919161676646714
+  },
+  "note": "Statistical output supports a decision; disposition is made by QA under site SOPs."
+}

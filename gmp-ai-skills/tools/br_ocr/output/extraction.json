@@ -1,0 +1,3774 @@
+[
+  {
+    "page": "page_01.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "DEMO- 202 6Nn1",
+    "value": null,
+    "unit": "",
+    "confidence": 24.7,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_01_batch_no.png",
+    "findings": [
+      "low OCR confidence (25)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_01.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "2026-08-24",
+    "value": null,
+    "unit": "",
+    "confidence": 95.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_01_exec_date.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_01.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "21,5",
+    "value": 21.5,
+    "unit": "°C",
+    "confidence": 94.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_01_temp_start.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_01.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "21.8",
+    "value": 21.8,
+    "unit": "°C",
+    "confidence": 95.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_01_temp_end.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_01.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "30",
+    "value": 30.0,
+    "unit": "min",
+    "confidence": 96.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_01_mix_time.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_01.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "49.8",
+    "value": 49.8,
+    "unit": "kg",
+    "confidence": 67.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_01_input_kg.png",
+    "findings": [
+      "low OCR confidence (67)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_01.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "48,9",
+    "value": 48.9,
+    "unit": "kg",
+    "confidence": 94.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_01_output_kg.png",
+    "findings": [
+      "two independent reads disagree ('48,9' vs '48.9')"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_01.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "98,2",
+    "value": 98.2,
+    "unit": "%",
+    "confidence": 74.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_01_yield_pct.png",
+    "findings": [
+      "low OCR confidence (74)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_01.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "JK 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 94.5,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_01_performed_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_01.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "SL 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 89.0,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_01_checked_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_02.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "DEMO-2026002",
+    "value": null,
+    "unit": "",
+    "confidence": 91.0,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_02_batch_no.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_02.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "9026-04-15",
+    "value": null,
+    "unit": "",
+    "confidence": 91.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_02_exec_date.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_02.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "979.5",
+    "value": 979.5,
+    "unit": "°C",
+    "confidence": 63.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_02_temp_start.png",
+    "findings": [
+      "outside 18.0-25.0 °C",
+      "two independent reads disagree ('979.5' vs '29.5')",
+      "low OCR confidence (63)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_02.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "23.3",
+    "value": 23.3,
+    "unit": "°C",
+    "confidence": 95.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_02_temp_end.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_02.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "30",
+    "value": 30.0,
+    "unit": "min",
+    "confidence": 96.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_02_mix_time.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_02.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "43.9",
+    "value": 43.9,
+    "unit": "kg",
+    "confidence": 87.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_02_input_kg.png",
+    "findings": [
+      "two independent reads disagree ('43.9' vs '48.9')",
+      "yield check failed: recorded 98.4 vs recalculated 109.6; verify input, output and yield"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_02.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "48.1",
+    "value": 48.1,
+    "unit": "kg",
+    "confidence": 63.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_02_output_kg.png",
+    "findings": [
+      "two independent reads disagree ('48.1' vs 'A8.1l')",
+      "low OCR confidence (63)",
+      "yield check failed: recorded 98.4 vs recalculated 109.6; verify input, output and yield"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_02.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "98.4",
+    "value": 98.4,
+    "unit": "%",
+    "confidence": 94.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_02_yield_pct.png",
+    "findings": [
+      "yield check failed: recorded 98.4 vs recalculated 109.6; verify input, output and yield"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_02.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "JK 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 94.0,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_02_performed_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_02.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "SI, 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 74.0,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_02_checked_by.png",
+    "findings": [
+      "low OCR confidence (74)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_03.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "DEMO-2026003",
+    "value": null,
+    "unit": "",
+    "confidence": 91.0,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_03_batch_no.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_03.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "2026-04-22",
+    "value": null,
+    "unit": "",
+    "confidence": 95.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_03_exec_date.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_03.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "20.4",
+    "value": 20.4,
+    "unit": "°C",
+    "confidence": 80.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_03_temp_start.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_03.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "23.2",
+    "value": 23.2,
+    "unit": "°C",
+    "confidence": 94.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_03_temp_end.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_03.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "30",
+    "value": 30.0,
+    "unit": "min",
+    "confidence": 69.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_03_mix_time.png",
+    "findings": [
+      "two independent reads disagree ('30' vs '320')",
+      "low OCR confidence (69)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_03.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "91.0",
+    "value": 91.0,
+    "unit": "kg",
+    "confidence": 76.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_03_input_kg.png",
+    "findings": [
+      "low OCR confidence (76)",
+      "yield check failed: recorded 97.1 vs recalculated 54.4; verify input, output and yield"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_03.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "49.5",
+    "value": 49.5,
+    "unit": "kg",
+    "confidence": 96.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_03_output_kg.png",
+    "findings": [
+      "yield check failed: recorded 97.1 vs recalculated 54.4; verify input, output and yield"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_03.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "97.1",
+    "value": 97.1,
+    "unit": "%",
+    "confidence": 96.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_03_yield_pct.png",
+    "findings": [
+      "yield check failed: recorded 97.1 vs recalculated 54.4; verify input, output and yield"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_03.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "TK 2076",
+    "value": null,
+    "unit": "",
+    "confidence": 69.0,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_03_performed_by.png",
+    "findings": [
+      "low OCR confidence (69)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_03.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "SL 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 95.0,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_03_checked_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_04.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "DEMO-2026004",
+    "value": null,
+    "unit": "",
+    "confidence": 89.0,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_04_batch_no.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_04.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "2026-09-18",
+    "value": null,
+    "unit": "",
+    "confidence": 82.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_04_exec_date.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_04.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "23-F 207",
+    "value": 207.0,
+    "unit": "°C",
+    "confidence": 92.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_04_temp_start.png",
+    "findings": [
+      "possible correction: confirm single line, initials, date, reason (GDP)",
+      "outside 18.0-25.0 °C",
+      "two independent reads disagree ('23-F 207' vs '23F 20.7')"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_04.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "21.0",
+    "value": 21.0,
+    "unit": "°C",
+    "confidence": 93.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_04_temp_end.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_04.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "30",
+    "value": 30.0,
+    "unit": "min",
+    "confidence": 96.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_04_mix_time.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_04.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "50.1",
+    "value": 50.1,
+    "unit": "kg",
+    "confidence": 96.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_04_input_kg.png",
+    "findings": [
+      "yield check failed: recorded 99.0 vs recalculated 12.0; verify input, output and yield"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_04.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "AD.6",
+    "value": 6.0,
+    "unit": "kg",
+    "confidence": 1.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_04_output_kg.png",
+    "findings": [
+      "two independent reads disagree ('AD.6' vs '49.6')",
+      "low OCR confidence (1)",
+      "yield check failed: recorded 99.0 vs recalculated 12.0; verify input, output and yield"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_04.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "99.0",
+    "value": 99.0,
+    "unit": "%",
+    "confidence": 95.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_04_yield_pct.png",
+    "findings": [
+      "yield check failed: recorded 99.0 vs recalculated 12.0; verify input, output and yield"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_04.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "JK 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 94.0,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_04_performed_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_04.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "SL 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 92.0,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_04_checked_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_05.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "DEMO-2026005",
+    "value": null,
+    "unit": "",
+    "confidence": 91.0,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_05_batch_no.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_05.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "2026-09-10",
+    "value": null,
+    "unit": "",
+    "confidence": 96.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_05_exec_date.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_05.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "20.8",
+    "value": 20.8,
+    "unit": "°C",
+    "confidence": 95.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_05_temp_start.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_05.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "19.8",
+    "value": 19.8,
+    "unit": "°C",
+    "confidence": 96.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_05_temp_end.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_05.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "31",
+    "value": 31.0,
+    "unit": "min",
+    "confidence": 95.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_05_mix_time.png",
+    "findings": [
+      "two independent reads disagree ('31' vs '3]')"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_05.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "48.8",
+    "value": 48.8,
+    "unit": "kg",
+    "confidence": 96.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_05_input_kg.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_05.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "47.3",
+    "value": 47.3,
+    "unit": "kg",
+    "confidence": 88.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_05_output_kg.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_05.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "96-9",
+    "value": null,
+    "unit": "%",
+    "confidence": 92.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_05_yield_pct.png",
+    "findings": [
+      "cannot read a single number"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_05.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "JK 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 96.0,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_05_performed_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_05.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "SL 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 87.5,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_05_checked_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_06.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "DEMO-2026006",
+    "value": null,
+    "unit": "",
+    "confidence": 89.0,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_06_batch_no.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_06.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "N)96-06-24",
+    "value": null,
+    "unit": "",
+    "confidence": 0.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_06_exec_date.png",
+    "findings": [
+      "low OCR confidence (0)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_06.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "20.1",
+    "value": 20.1,
+    "unit": "°C",
+    "confidence": 94.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_06_temp_start.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_06.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "21.2",
+    "value": 21.2,
+    "unit": "°C",
+    "confidence": 92.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_06_temp_end.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_06.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "30",
+    "value": 30.0,
+    "unit": "min",
+    "confidence": 96.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_06_mix_time.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_06.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "49.4",
+    "value": 49.4,
+    "unit": "kg",
+    "confidence": 96.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_06_input_kg.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_06.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "47.9",
+    "value": 47.9,
+    "unit": "kg",
+    "confidence": 93.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_06_output_kg.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_06.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "97.0",
+    "value": 97.0,
+    "unit": "%",
+    "confidence": 95.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_06_yield_pct.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_06.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "WK 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 66.5,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_06_performed_by.png",
+    "findings": [
+      "low OCR confidence (66)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_06.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "SL 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 84.0,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_06_checked_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_07.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "DEMO-2026007",
+    "value": null,
+    "unit": "",
+    "confidence": 53.0,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_07_batch_no.png",
+    "findings": [
+      "low OCR confidence (53)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_07.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "9026-03-15",
+    "value": null,
+    "unit": "",
+    "confidence": 88.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_07_exec_date.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_07.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "19.9",
+    "value": 19.9,
+    "unit": "°C",
+    "confidence": 96.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_07_temp_start.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_07.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "21.3",
+    "value": 21.3,
+    "unit": "°C",
+    "confidence": 90.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_07_temp_end.png",
+    "findings": [
+      "two independent reads disagree ('21.3' vs '21.9')"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_07.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "30",
+    "value": 30.0,
+    "unit": "min",
+    "confidence": 96.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_07_mix_time.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_07.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "49.6",
+    "value": 49.6,
+    "unit": "kg",
+    "confidence": 96.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_07_input_kg.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_07.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "48 1",
+    "value": null,
+    "unit": "kg",
+    "confidence": 75.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_07_output_kg.png",
+    "findings": [
+      "cannot read a single number",
+      "low OCR confidence (75)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_07.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "97.0",
+    "value": 97.0,
+    "unit": "%",
+    "confidence": 93.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_07_yield_pct.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_07.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "JK 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 81.5,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_07_performed_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_07.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "SI 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 73.5,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_07_checked_by.png",
+    "findings": [
+      "low OCR confidence (74)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_08.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "DEMO.20276008",
+    "value": null,
+    "unit": "",
+    "confidence": 50.0,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_08_batch_no.png",
+    "findings": [
+      "low OCR confidence (50)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_08.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "2026-07-15",
+    "value": null,
+    "unit": "",
+    "confidence": 96.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_08_exec_date.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_08.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "21.2",
+    "value": 21.2,
+    "unit": "°C",
+    "confidence": 69.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_08_temp_start.png",
+    "findings": [
+      "low OCR confidence (69)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_08.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "22:6",
+    "value": null,
+    "unit": "°C",
+    "confidence": 81.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_08_temp_end.png",
+    "findings": [
+      "cannot read a single number"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_08.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "30",
+    "value": 30.0,
+    "unit": "min",
+    "confidence": 95.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_08_mix_time.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_08.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "49.8",
+    "value": 49.8,
+    "unit": "kg",
+    "confidence": 96.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_08_input_kg.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_08.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "48.4",
+    "value": 48.4,
+    "unit": "kg",
+    "confidence": 95.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_08_output_kg.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_08.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "97.2",
+    "value": 97.2,
+    "unit": "%",
+    "confidence": 89.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_08_yield_pct.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_08.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "JK 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 90.5,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_08_performed_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_08.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "",
+    "value": null,
+    "unit": "",
+    "confidence": 0.0,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_08_checked_by.png",
+    "findings": [
+      "missing entry"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_09.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "DEMO-2026009",
+    "value": null,
+    "unit": "",
+    "confidence": 90.0,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_09_batch_no.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_09.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "INIG_NG6-73",
+    "value": null,
+    "unit": "",
+    "confidence": 0.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_09_exec_date.png",
+    "findings": [
+      "low OCR confidence (0)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_09.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "22.0",
+    "value": 22.0,
+    "unit": "°C",
+    "confidence": 95.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_09_temp_start.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_09.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "22.4",
+    "value": 22.4,
+    "unit": "°C",
+    "confidence": 96.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_09_temp_end.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_09.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "30",
+    "value": 30.0,
+    "unit": "min",
+    "confidence": 96.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_09_mix_time.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_09.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "51.3",
+    "value": 51.3,
+    "unit": "kg",
+    "confidence": 96.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_09_input_kg.png",
+    "findings": [
+      "two independent reads disagree ('51.3' vs '91.3')",
+      "yield check failed: recorded 97.0 vs recalculated 97.7; verify input, output and yield"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_09.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "50.1",
+    "value": 50.1,
+    "unit": "kg",
+    "confidence": 96.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_09_output_kg.png",
+    "findings": [
+      "yield check failed: recorded 97.0 vs recalculated 97.7; verify input, output and yield"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_09.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "97./",
+    "value": 97.0,
+    "unit": "%",
+    "confidence": 85.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_09_yield_pct.png",
+    "findings": [
+      "yield check failed: recorded 97.0 vs recalculated 97.7; verify input, output and yield"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_09.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "JK 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 94.0,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_09_performed_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_09.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "SL 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 90.5,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_09_checked_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_10.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "NEMNO-2026010",
+    "value": null,
+    "unit": "",
+    "confidence": 7.0,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_10_batch_no.png",
+    "findings": [
+      "low OCR confidence (7)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_10.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "2026-07-20",
+    "value": null,
+    "unit": "",
+    "confidence": 46.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_10_exec_date.png",
+    "findings": [
+      "low OCR confidence (46)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_10.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "22.5",
+    "value": 22.5,
+    "unit": "°C",
+    "confidence": 79.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_10_temp_start.png",
+    "findings": [
+      "low OCR confidence (79)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_10.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "20.7",
+    "value": 20.7,
+    "unit": "°C",
+    "confidence": 95.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_10_temp_end.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_10.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "29",
+    "value": 29.0,
+    "unit": "min",
+    "confidence": 96.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_10_mix_time.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_10.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "50.5",
+    "value": 50.5,
+    "unit": "kg",
+    "confidence": 80.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_10_input_kg.png",
+    "findings": [
+      "two independent reads disagree ('50.5' vs '90.5')"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_10.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "49.4",
+    "value": 49.4,
+    "unit": "kg",
+    "confidence": 95.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_10_output_kg.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_10.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "97.8",
+    "value": 97.8,
+    "unit": "%",
+    "confidence": 96.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_10_yield_pct.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_10.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "JK 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 96.0,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_10_performed_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_10.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "SE 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 90.5,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_10_checked_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_11.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "DEMO-2026011",
+    "value": null,
+    "unit": "",
+    "confidence": 89.0,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_11_batch_no.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_11.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "NIE_03-14",
+    "value": null,
+    "unit": "",
+    "confidence": 1.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_11_exec_date.png",
+    "findings": [
+      "low OCR confidence (1)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_11.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "23.5",
+    "value": 23.5,
+    "unit": "°C",
+    "confidence": 93.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_11_temp_start.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_11.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "19.6",
+    "value": 19.6,
+    "unit": "°C",
+    "confidence": 94.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_11_temp_end.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_11.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "31",
+    "value": 31.0,
+    "unit": "min",
+    "confidence": 95.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_11_mix_time.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_11.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "49.1",
+    "value": 49.1,
+    "unit": "kg",
+    "confidence": 79.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_11_input_kg.png",
+    "findings": [
+      "two independent reads disagree ('49.1' vs '49]')",
+      "low OCR confidence (79)",
+      "yield check failed: recorded 938.2 vs recalculated 98.2; verify input, output and yield"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_11.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "48.2",
+    "value": 48.2,
+    "unit": "kg",
+    "confidence": 83.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_11_output_kg.png",
+    "findings": [
+      "two independent reads disagree ('48.2' vs '48.9')",
+      "yield check failed: recorded 938.2 vs recalculated 98.2; verify input, output and yield"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_11.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "938.2",
+    "value": 938.2,
+    "unit": "%",
+    "confidence": 80.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_11_yield_pct.png",
+    "findings": [
+      "outside 95.0-101.0 %",
+      "two independent reads disagree ('938.2' vs '98.2')",
+      "yield check failed: recorded 938.2 vs recalculated 98.2; verify input, output and yield"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_11.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "IK 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 77.5,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_11_performed_by.png",
+    "findings": [
+      "low OCR confidence (78)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_11.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "SI] 2076",
+    "value": null,
+    "unit": "",
+    "confidence": 60.0,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_11_checked_by.png",
+    "findings": [
+      "low OCR confidence (60)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_12.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "DEMO-2026012",
+    "value": null,
+    "unit": "",
+    "confidence": 71.0,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_12_batch_no.png",
+    "findings": [
+      "low OCR confidence (71)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_12.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "2026-04-29",
+    "value": null,
+    "unit": "",
+    "confidence": 79.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_12_exec_date.png",
+    "findings": [
+      "low OCR confidence (79)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_12.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "21.0",
+    "value": 21.0,
+    "unit": "°C",
+    "confidence": 96.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_12_temp_start.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_12.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "19.7",
+    "value": 19.7,
+    "unit": "°C",
+    "confidence": 93.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_12_temp_end.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_12.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "36",
+    "value": 36.0,
+    "unit": "min",
+    "confidence": 96.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_12_mix_time.png",
+    "findings": [
+      "outside 28.0-32.0 min"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_12.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "48.7",
+    "value": 48.7,
+    "unit": "kg",
+    "confidence": 86.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_12_input_kg.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_12.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "48.3",
+    "value": 48.3,
+    "unit": "kg",
+    "confidence": 73.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_12_output_kg.png",
+    "findings": [
+      "low OCR confidence (73)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_12.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "99,2",
+    "value": 99.2,
+    "unit": "%",
+    "confidence": 95.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_12_yield_pct.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_12.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "JK 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 93.0,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_12_performed_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_12.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "SL 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 93.0,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_12_checked_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_13.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "DEMO-2026013",
+    "value": null,
+    "unit": "",
+    "confidence": 83.0,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_13_batch_no.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_13.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "9026.03-25",
+    "value": null,
+    "unit": "",
+    "confidence": 74.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_13_exec_date.png",
+    "findings": [
+      "low OCR confidence (74)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_13.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "21.8",
+    "value": 21.8,
+    "unit": "°C",
+    "confidence": 94.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_13_temp_start.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_13.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "22.3",
+    "value": 22.3,
+    "unit": "°C",
+    "confidence": 95.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_13_temp_end.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_13.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "30",
+    "value": 30.0,
+    "unit": "min",
+    "confidence": 96.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_13_mix_time.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_13.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "51.0",
+    "value": 51.0,
+    "unit": "kg",
+    "confidence": 84.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_13_input_kg.png",
+    "findings": [
+      "two independent reads disagree ('51.0' vs '57.0')"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_13.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "50.6",
+    "value": 50.6,
+    "unit": "kg",
+    "confidence": 96.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_13_output_kg.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_13.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "99.2",
+    "value": 99.2,
+    "unit": "%",
+    "confidence": 92.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_13_yield_pct.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_13.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "JK 2926",
+    "value": null,
+    "unit": "",
+    "confidence": 89.5,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_13_performed_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_13.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "SE 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 92.5,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_13_checked_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_14.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "DEMO-2026014",
+    "value": null,
+    "unit": "",
+    "confidence": 79.0,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_14_batch_no.png",
+    "findings": [
+      "low OCR confidence (79)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_14.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "202 6-04-28",
+    "value": null,
+    "unit": "",
+    "confidence": 74.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_14_exec_date.png",
+    "findings": [
+      "low OCR confidence (74)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_14.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "22.8",
+    "value": 22.8,
+    "unit": "°C",
+    "confidence": 86.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_14_temp_start.png",
+    "findings": [
+      "two independent reads disagree ('22.8' vs '228')"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_14.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "21.8",
+    "value": 21.8,
+    "unit": "°C",
+    "confidence": 96.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_14_temp_end.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_14.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "31",
+    "value": 31.0,
+    "unit": "min",
+    "confidence": 96.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_14_mix_time.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_14.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "50.7",
+    "value": 50.7,
+    "unit": "kg",
+    "confidence": 95.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_14_input_kg.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_14.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "49.2",
+    "value": 49.2,
+    "unit": "kg",
+    "confidence": 96.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_14_output_kg.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_14.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "97.0",
+    "value": 97.0,
+    "unit": "%",
+    "confidence": 84.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_14_yield_pct.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_14.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "JK 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 94.0,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_14_performed_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_14.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "SL 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 92.0,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_14_checked_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_15.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "DEMO-2026015",
+    "value": null,
+    "unit": "",
+    "confidence": 92.0,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_15_batch_no.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_15.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "2026-02-25",
+    "value": null,
+    "unit": "",
+    "confidence": 96.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_15_exec_date.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_15.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "21.J",
+    "value": 21.0,
+    "unit": "°C",
+    "confidence": 76.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_15_temp_start.png",
+    "findings": [
+      "two independent reads disagree ('21.J' vs 'PLT')",
+      "low OCR confidence (76)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_15.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "22,3",
+    "value": 22.3,
+    "unit": "°C",
+    "confidence": 93.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_15_temp_end.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_15.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "30",
+    "value": 30.0,
+    "unit": "min",
+    "confidence": 96.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_15_mix_time.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_15.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "51.2",
+    "value": 51.2,
+    "unit": "kg",
+    "confidence": 93.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_15_input_kg.png",
+    "findings": [
+      "yield check failed: recorded 101.0 vs recalculated 40.4; verify input, output and yield"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_15.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "20.7",
+    "value": 20.7,
+    "unit": "kg",
+    "confidence": 79.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_15_output_kg.png",
+    "findings": [
+      "two independent reads disagree ('20.7' vs '90.7')",
+      "low OCR confidence (79)",
+      "yield check failed: recorded 101.0 vs recalculated 40.4; verify input, output and yield"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_15.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "101.0",
+    "value": 101.0,
+    "unit": "%",
+    "confidence": 96.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_15_yield_pct.png",
+    "findings": [
+      "yield check failed: recorded 101.0 vs recalculated 40.4; verify input, output and yield"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_15.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "JK 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 95.5,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_15_performed_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_15.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "SL 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 81.0,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_15_checked_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_16.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "DEMO-2026016",
+    "value": null,
+    "unit": "",
+    "confidence": 24.0,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_16_batch_no.png",
+    "findings": [
+      "low OCR confidence (24)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_16.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "INPE-07-16",
+    "value": null,
+    "unit": "",
+    "confidence": 31.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_16_exec_date.png",
+    "findings": [
+      "low OCR confidence (31)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_16.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "21.5",
+    "value": 21.5,
+    "unit": "°C",
+    "confidence": 93.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_16_temp_start.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_16.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "23.3",
+    "value": 23.3,
+    "unit": "°C",
+    "confidence": 95.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_16_temp_end.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_16.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "30",
+    "value": 30.0,
+    "unit": "min",
+    "confidence": 96.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_16_mix_time.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_16.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "49.8",
+    "value": 49.8,
+    "unit": "kg",
+    "confidence": 96.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_16_input_kg.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_16.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "48.9",
+    "value": 48.9,
+    "unit": "kg",
+    "confidence": 90.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_16_output_kg.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_16.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "98.2",
+    "value": 98.2,
+    "unit": "%",
+    "confidence": 94.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_16_yield_pct.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_16.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "JK 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 95.0,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_16_performed_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_16.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "SL 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 91.0,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_16_checked_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_17.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "DEMO-2026017",
+    "value": null,
+    "unit": "",
+    "confidence": 91.0,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_17_batch_no.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_17.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "50N26.N6-10",
+    "value": null,
+    "unit": "",
+    "confidence": 30.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_17_exec_date.png",
+    "findings": [
+      "low OCR confidence (30)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_17.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "22.2",
+    "value": 22.2,
+    "unit": "°C",
+    "confidence": 92.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_17_temp_start.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_17.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "20.1",
+    "value": 20.1,
+    "unit": "°C",
+    "confidence": 93.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_17_temp_end.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_17.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "29",
+    "value": 29.0,
+    "unit": "min",
+    "confidence": 96.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_17_mix_time.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_17.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "48.1",
+    "value": 48.1,
+    "unit": "kg",
+    "confidence": 68.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_17_input_kg.png",
+    "findings": [
+      "two independent reads disagree ('48.1' vs '48.7')",
+      "low OCR confidence (68)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_17.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "47 3",
+    "value": null,
+    "unit": "kg",
+    "confidence": 66.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_17_output_kg.png",
+    "findings": [
+      "cannot read a single number",
+      "low OCR confidence (66)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_17.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "98.3",
+    "value": 98.3,
+    "unit": "%",
+    "confidence": 94.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_17_yield_pct.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_17.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "JK 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 96.0,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_17_performed_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_17.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "SE, 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 71.0,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_17_checked_by.png",
+    "findings": [
+      "low OCR confidence (71)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_18.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "NEMO-2026018",
+    "value": null,
+    "unit": "",
+    "confidence": 72.0,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_18_batch_no.png",
+    "findings": [
+      "low OCR confidence (72)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_18.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "2026-05-26",
+    "value": null,
+    "unit": "",
+    "confidence": 80.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_18_exec_date.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_18.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "19.7",
+    "value": 19.7,
+    "unit": "°C",
+    "confidence": 87.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_18_temp_start.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_18.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "A16",
+    "value": 16.0,
+    "unit": "°C",
+    "confidence": 40.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_18_temp_end.png",
+    "findings": [
+      "outside 18.0-25.0 °C",
+      "low OCR confidence (40)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_18.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "30",
+    "value": 30.0,
+    "unit": "min",
+    "confidence": 95.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_18_mix_time.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_18.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "49.3",
+    "value": 49.3,
+    "unit": "kg",
+    "confidence": 95.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_18_input_kg.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_18.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "ay me |",
+    "value": null,
+    "unit": "kg",
+    "confidence": 34.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_18_output_kg.png",
+    "findings": [
+      "cannot read a single number",
+      "two independent reads disagree ('ay me |' vs 'at 7')",
+      "low OCR confidence (34)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_18.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "96.8",
+    "value": 96.8,
+    "unit": "%",
+    "confidence": 95.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_18_yield_pct.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_18.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "JK 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 96.0,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_18_performed_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_18.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "SI 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 87.0,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_18_checked_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_19.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "DEMO-2026019",
+    "value": null,
+    "unit": "",
+    "confidence": 92.0,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_19_batch_no.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_19.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "2026-09-22",
+    "value": null,
+    "unit": "",
+    "confidence": 73.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_19_exec_date.png",
+    "findings": [
+      "low OCR confidence (73)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_19.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "21.3",
+    "value": 21.3,
+    "unit": "°C",
+    "confidence": 92.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_19_temp_start.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_19.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "21.9",
+    "value": 21.9,
+    "unit": "°C",
+    "confidence": 94.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_19_temp_end.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_19.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "31",
+    "value": 31.0,
+    "unit": "min",
+    "confidence": 96.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_19_mix_time.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_19.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "50.6",
+    "value": 50.6,
+    "unit": "kg",
+    "confidence": 95.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_19_input_kg.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_19.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "49.4",
+    "value": 49.4,
+    "unit": "kg",
+    "confidence": 95.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_19_output_kg.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_19.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "97.6",
+    "value": 97.6,
+    "unit": "%",
+    "confidence": 90.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_19_yield_pct.png",
+    "findings": [
+      "two independent reads disagree ('97.6' vs '97 6')"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_19.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "1K 20276",
+    "value": null,
+    "unit": "",
+    "confidence": 74.5,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_19_performed_by.png",
+    "findings": [
+      "low OCR confidence (74)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_19.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "SL 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 94.5,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_19_checked_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_20.png",
+    "field": "batch_no",
+    "label": "Batch No.",
+    "ocr_text": "A ChAT).20906020",
+    "value": null,
+    "unit": "",
+    "confidence": 0.0,
+    "box": [
+      380,
+      260,
+      800,
+      330
+    ],
+    "crop": "page_20_batch_no.png",
+    "findings": [
+      "low OCR confidence (0)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_20.png",
+    "field": "exec_date",
+    "label": "Execution date",
+    "ocr_text": "ANOR_.N9-77",
+    "value": null,
+    "unit": "",
+    "confidence": 1.0,
+    "box": [
+      380,
+      350,
+      800,
+      420
+    ],
+    "crop": "page_20_exec_date.png",
+    "findings": [
+      "low OCR confidence (1)"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_20.png",
+    "field": "temp_start",
+    "label": "Mixing temp. start",
+    "ocr_text": "19.8",
+    "value": 19.8,
+    "unit": "°C",
+    "confidence": 96.0,
+    "box": [
+      380,
+      470,
+      640,
+      540
+    ],
+    "crop": "page_20_temp_start.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_20.png",
+    "field": "temp_end",
+    "label": "Mixing temp. end",
+    "ocr_text": "21.6",
+    "value": 21.6,
+    "unit": "°C",
+    "confidence": 96.0,
+    "box": [
+      380,
+      560,
+      640,
+      630
+    ],
+    "crop": "page_20_temp_end.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_20.png",
+    "field": "mix_time",
+    "label": "Mixing time",
+    "ocr_text": "30",
+    "value": 30.0,
+    "unit": "min",
+    "confidence": 96.0,
+    "box": [
+      380,
+      650,
+      640,
+      720
+    ],
+    "crop": "page_20_mix_time.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_20.png",
+    "field": "input_kg",
+    "label": "Input (API + excipients)",
+    "ocr_text": "48.6",
+    "value": 48.6,
+    "unit": "kg",
+    "confidence": 96.0,
+    "box": [
+      380,
+      770,
+      640,
+      840
+    ],
+    "crop": "page_20_input_kg.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_20.png",
+    "field": "output_kg",
+    "label": "Output (bulk)",
+    "ocr_text": "48.2",
+    "value": 48.2,
+    "unit": "kg",
+    "confidence": 87.0,
+    "box": [
+      380,
+      860,
+      640,
+      930
+    ],
+    "crop": "page_20_output_kg.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_20.png",
+    "field": "yield_pct",
+    "label": "Yield (recorded)",
+    "ocr_text": "99.2",
+    "value": 99.2,
+    "unit": "%",
+    "confidence": 95.0,
+    "box": [
+      380,
+      950,
+      640,
+      1020
+    ],
+    "crop": "page_20_yield_pct.png",
+    "findings": [
+      "two independent reads disagree ('99.2' vs '99,2')"
+    ],
+    "route": "REVIEW"
+  },
+  {
+    "page": "page_20.png",
+    "field": "performed_by",
+    "label": "Performed by / date",
+    "ocr_text": "JK 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 95.0,
+    "box": [
+      380,
+      1110,
+      800,
+      1180
+    ],
+    "crop": "page_20_performed_by.png",
+    "findings": [],
+    "route": "AUTO_OK"
+  },
+  {
+    "page": "page_20.png",
+    "field": "checked_by",
+    "label": "Checked by / date",
+    "ocr_text": "Sit 2026",
+    "value": null,
+    "unit": "",
+    "confidence": 73.5,
+    "box": [
+      380,
+      1200,
+      800,
+      1270
+    ],
+    "crop": "page_20_checked_by.png",
+    "findings": [
+      "low OCR confidence (74)"
+    ],
+    "route": "REVIEW"
+  }
+]

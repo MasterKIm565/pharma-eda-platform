@@ -1,0 +1,7 @@
+pytesseract>=0.3.10   # needs the Tesseract binary (tested with 5.3.4)
+opencv-python-headless>=4.8
+Pillow>=10
+pandas>=2.0
+matplotlib>=3.7
+numpy>=1.24
+scipy>=1.10

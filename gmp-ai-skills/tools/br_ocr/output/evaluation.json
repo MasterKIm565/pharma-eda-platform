@@ -1,0 +1,13 @@
+{
+  "fields": 200,
+  "numeric_field_exact_match": "105/120",
+  "confusion_matrix": {
+    "TP": 18,
+    "FN": 0,
+    "FP": 55,
+    "TN": 127
+  },
+  "sensitivity_need_human_flagged": 1.0,
+  "specificity": 0.698,
+  "misses": []
+}

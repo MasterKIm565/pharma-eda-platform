@@ -1,0 +1,352 @@
+[
+  {
+    "page": 1,
+    "scenario": "normal",
+    "events": [],
+    "truth": {
+      "batch_no": "DEMO-2026001",
+      "exec_date": "2026-08-24",
+      "temp_start": "21.5",
+      "temp_end": "21.8",
+      "mix_time": "30",
+      "input_kg": "49.8",
+      "output_kg": "48.9",
+      "yield_pct": "98.2",
+      "performed_by": "JK 2026",
+      "checked_by": "SL 2026"
+    }
+  },
+  {
+    "page": 2,
+    "scenario": "normal",
+    "events": [],
+    "truth": {
+      "batch_no": "DEMO-2026002",
+      "exec_date": "2026-04-15",
+      "temp_start": "22.5",
+      "temp_end": "23.3",
+      "mix_time": "30",
+      "input_kg": "48.9",
+      "output_kg": "48.1",
+      "yield_pct": "98.4",
+      "performed_by": "JK 2026",
+      "checked_by": "SL 2026"
+    }
+  },
+  {
+    "page": 3,
+    "scenario": "normal",
+    "events": [],
+    "truth": {
+      "batch_no": "DEMO-2026003",
+      "exec_date": "2026-04-22",
+      "temp_start": "20.4",
+      "temp_end": "23.2",
+      "mix_time": "30",
+      "input_kg": "51.0",
+      "output_kg": "49.5",
+      "yield_pct": "97.1",
+      "performed_by": "JK 2026",
+      "checked_by": "SL 2026"
+    }
+  },
+  {
+    "page": 4,
+    "scenario": "correction",
+    "events": [
+      "GDP correction on temp_start"
+    ],
+    "truth": {
+      "batch_no": "DEMO-2026004",
+      "exec_date": "2026-09-18",
+      "temp_start": "20.7",
+      "temp_end": "21.0",
+      "mix_time": "30",
+      "input_kg": "50.1",
+      "output_kg": "49.6",
+      "yield_pct": "99.0",
+      "performed_by": "JK 2026",
+      "checked_by": "SL 2026"
+    }
+  },
+  {
+    "page": 5,
+    "scenario": "normal",
+    "events": [],
+    "truth": {
+      "batch_no": "DEMO-2026005",
+      "exec_date": "2026-09-10",
+      "temp_start": "20.8",
+      "temp_end": "19.8",
+      "mix_time": "31",
+      "input_kg": "48.8",
+      "output_kg": "47.3",
+      "yield_pct": "96.9",
+      "performed_by": "JK 2026",
+      "checked_by": "SL 2026"
+    }
+  },
+  {
+    "page": 6,
+    "scenario": "normal",
+    "events": [],
+    "truth": {
+      "batch_no": "DEMO-2026006",
+      "exec_date": "2026-06-24",
+      "temp_start": "20.1",
+      "temp_end": "21.2",
+      "mix_time": "30",
+      "input_kg": "49.4",
+      "output_kg": "47.9",
+      "yield_pct": "97.0",
+      "performed_by": "JK 2026",
+      "checked_by": "SL 2026"
+    }
+  },
+  {
+    "page": 7,
+    "scenario": "normal",
+    "events": [],
+    "truth": {
+      "batch_no": "DEMO-2026007",
+      "exec_date": "2026-03-15",
+      "temp_start": "19.9",
+      "temp_end": "21.3",
+      "mix_time": "30",
+      "input_kg": "49.6",
+      "output_kg": "48.1",
+      "yield_pct": "97.0",
+      "performed_by": "JK 2026",
+      "checked_by": "SL 2026"
+    }
+  },
+  {
+    "page": 8,
+    "scenario": "missing_check",
+    "events": [
+      "checked_by missing"
+    ],
+    "truth": {
+      "batch_no": "DEMO-2026008",
+      "exec_date": "2026-07-15",
+      "temp_start": "21.2",
+      "temp_end": "22.6",
+      "mix_time": "30",
+      "input_kg": "49.8",
+      "output_kg": "48.4",
+      "yield_pct": "97.2",
+      "performed_by": "JK 2026",
+      "checked_by": ""
+    }
+  },
+  {
+    "page": 9,
+    "scenario": "normal",
+    "events": [],
+    "truth": {
+      "batch_no": "DEMO-2026009",
+      "exec_date": "2026-06-23",
+      "temp_start": "22.0",
+      "temp_end": "22.4",
+      "mix_time": "30",
+      "input_kg": "51.3",
+      "output_kg": "50.1",
+      "yield_pct": "97.7",
+      "performed_by": "JK 2026",
+      "checked_by": "SL 2026"
+    }
+  },
+  {
+    "page": 10,
+    "scenario": "normal",
+    "events": [],
+    "truth": {
+      "batch_no": "DEMO-2026010",
+      "exec_date": "2026-07-20",
+      "temp_start": "22.5",
+      "temp_end": "20.7",
+      "mix_time": "29",
+      "input_kg": "50.5",
+      "output_kg": "49.4",
+      "yield_pct": "97.8",
+      "performed_by": "JK 2026",
+      "checked_by": "SL 2026"
+    }
+  },
+  {
+    "page": 11,
+    "scenario": "normal",
+    "events": [],
+    "truth": {
+      "batch_no": "DEMO-2026011",
+      "exec_date": "2026-03-14",
+      "temp_start": "23.5",
+      "temp_end": "19.6",
+      "mix_time": "31",
+      "input_kg": "49.1",
+      "output_kg": "48.2",
+      "yield_pct": "98.2",
+      "performed_by": "JK 2026",
+      "checked_by": "SL 2026"
+    }
+  },
+  {
+    "page": 12,
+    "scenario": "out_of_range",
+    "events": [
+      "mix_time out of range"
+    ],
+    "truth": {
+      "batch_no": "DEMO-2026012",
+      "exec_date": "2026-04-22",
+      "temp_start": "21.0",
+      "temp_end": "19.7",
+      "mix_time": "36",
+      "input_kg": "48.7",
+      "output_kg": "48.3",
+      "yield_pct": "99.2",
+      "performed_by": "JK 2026",
+      "checked_by": "SL 2026"
+    }
+  },
+  {
+    "page": 13,
+    "scenario": "normal",
+    "events": [],
+    "truth": {
+      "batch_no": "DEMO-2026013",
+      "exec_date": "2026-03-25",
+      "temp_start": "21.8",
+      "temp_end": "22.3",
+      "mix_time": "30",
+      "input_kg": "51.0",
+      "output_kg": "50.6",
+      "yield_pct": "99.2",
+      "performed_by": "JK 2026",
+      "checked_by": "SL 2026"
+    }
+  },
+  {
+    "page": 14,
+    "scenario": "normal",
+    "events": [],
+    "truth": {
+      "batch_no": "DEMO-2026014",
+      "exec_date": "2026-04-28",
+      "temp_start": "22.8",
+      "temp_end": "21.8",
+      "mix_time": "31",
+      "input_kg": "50.7",
+      "output_kg": "49.2",
+      "yield_pct": "97.0",
+      "performed_by": "JK 2026",
+      "checked_by": "SL 2026"
+    }
+  },
+  {
+    "page": 15,
+    "scenario": "yield_mismatch",
+    "events": [
+      "recorded yield != output/input"
+    ],
+    "truth": {
+      "batch_no": "DEMO-2026015",
+      "exec_date": "2026-02-25",
+      "temp_start": "21.1",
+      "temp_end": "22.3",
+      "mix_time": "30",
+      "input_kg": "51.2",
+      "output_kg": "50.7",
+      "yield_pct": "101.0",
+      "performed_by": "JK 2026",
+      "checked_by": "SL 2026"
+    }
+  },
+  {
+    "page": 16,
+    "scenario": "normal",
+    "events": [],
+    "truth": {
+      "batch_no": "DEMO-2026016",
+      "exec_date": "2026-07-16",
+      "temp_start": "21.5",
+      "temp_end": "23.3",
+      "mix_time": "30",
+      "input_kg": "49.8",
+      "output_kg": "48.9",
+      "yield_pct": "98.2",
+      "performed_by": "JK 2026",
+      "checked_by": "SL 2026"
+    }
+  },
+  {
+    "page": 17,
+    "scenario": "normal",
+    "events": [],
+    "truth": {
+      "batch_no": "DEMO-2026017",
+      "exec_date": "2026-06-10",
+      "temp_start": "22.2",
+      "temp_end": "20.1",
+      "mix_time": "29",
+      "input_kg": "48.1",
+      "output_kg": "47.3",
+      "yield_pct": "98.3",
+      "performed_by": "JK 2026",
+      "checked_by": "SL 2026"
+    }
+  },
+  {
+    "page": 18,
+    "scenario": "messy",
+    "events": [
+      "messy writing on temp_end/output_kg"
+    ],
+    "truth": {
+      "batch_no": "DEMO-2026018",
+      "exec_date": "2026-05-26",
+      "temp_start": "19.7",
+      "temp_end": "21.6",
+      "mix_time": "30",
+      "input_kg": "49.3",
+      "output_kg": "47.7",
+      "yield_pct": "96.8",
+      "performed_by": "JK 2026",
+      "checked_by": "SL 2026"
+    }
+  },
+  {
+    "page": 19,
+    "scenario": "normal",
+    "events": [],
+    "truth": {
+      "batch_no": "DEMO-2026019",
+      "exec_date": "2026-09-22",
+      "temp_start": "21.3",
+      "temp_end": "21.9",
+      "mix_time": "31",
+      "input_kg": "50.6",
+      "output_kg": "49.4",
+      "yield_pct": "97.6",
+      "performed_by": "JK 2026",
+      "checked_by": "SL 2026"
+    }
+  },
+  {
+    "page": 20,
+    "scenario": "normal",
+    "events": [],
+    "truth": {
+      "batch_no": "DEMO-2026020",
+      "exec_date": "2026-09-27",
+      "temp_start": "19.8",
+      "temp_end": "21.6",
+      "mix_time": "30",
+      "input_kg": "48.6",
+      "output_kg": "48.2",
+      "yield_pct": "99.2",
+      "performed_by": "JK 2026",
+      "checked_by": "SL 2026"
+    }
+  }
+]

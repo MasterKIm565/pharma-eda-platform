@@ -1,0 +1,41 @@
+{
+  "tool": "gmp_stats",
+  "version": "0.1.0",
+  "analysis": "capability",
+  "run_at_utc": "2026-12-11T07:58:14+00:00",
+  "inputs": [
+    {
+      "file": "examples/assay.csv",
+      "sha256": "a253b8d85ca4917140b6841c17df6124ef1a12cbf31866bb23ffcd4af058292f"
+    }
+  ],
+  "parameters": {
+    "col": "assay",
+    "lsl": 95.0,
+    "usl": 105.0
+  },
+  "result": {
+    "n": 25,
+    "mean": 99.978,
+    "sigma_within": 0.4598847517730503,
+    "sigma_overall": 0.47884409432159236,
+    "lsl": 95.0,
+    "usl": 105.0,
+    "cp": 3.624096385542163,
+    "cpk": 3.6081503614457735,
+    "pp": 3.480603992888197,
+    "ppk": 3.465289335319485,
+    "ppk_ci95": [
+      2.4763017116262445,
+      4.454276959012725
+    ],
+    "normality_p": 0.8604152375041689,
+    "normality_test": "Shapiro-Wilk",
+    "stable": false,
+    "warnings": [
+      "process shows special-cause signals; capability indices are not conclusive",
+      "n=25 < 30; report the confidence interval, not the point estimate alone"
+    ]
+  },
+  "note": "Statistical output supports a decision; disposition is made by QA under site SOPs."
+}
