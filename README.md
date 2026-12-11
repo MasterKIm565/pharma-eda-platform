@@ -138,6 +138,55 @@ MIT License - See LICENSE file for details
 
 **⭐ Star this repo if you find it useful!**
 
-## GMP AI Skills
+## GMP AI Skills ([`gmp-ai-skills/`](gmp-ai-skills/))
 
-Deterministic GMP statistics engine, handwritten batch-record OCR review agent, and guideline-monitor / SOP gap / critic agents: see [`gmp-ai-skills/`](gmp-ai-skills/).
+AI skills, agents and Python tools I built from validation work at a biologics CDMO and from studying recent GMP guideline revisions (PIC/S PI 006-4, Annex 1 and PI 058-1, draft Annex 11 and Annex 22, the Annex 15 revision concept paper). The same content is also in `gmp-ai-skills.zip`.
+
+> **Principle: the model drafts and explains. Fixed code computes. A person approves.**
+> This follows the direction of the EU GMP Annex 22 **draft** (2025, not yet in force): generative AI is not used for critical GMP decisions, outputs stay traceable to the source, low-confidence results go to a human, and testing is independent of the builder.
+
+### 1. Python tools (deterministic code)
+
+| Tool | What it does | Evidence |
+|---|---|---|
+| [**gmp_stats**](gmp-ai-skills/tools/gmp_stats) (statistics engine) | Control charts (I-MR, X̄-R, Western Electric and Nelson trend rules), process capability (Cp/Cpk/Pp/Ppk with Ppk 95% CI), equivalence testing (Welch TOST), one-way ANOVA with Levene's test, and stability batch poolability (ANCOVA at the 0.25 level). Every run writes a JSON record with the input file SHA-256, tool version and run time. | 8 known-answer tests pass |
+| [**br_ocr**](gmp-ai-skills/tools/br_ocr) (handwritten batch-record OCR review) | Finds each field value on scanned handwritten batch records (two independent reads), checks for single-line corrections (GDP), missing entries, out-of-range values and yield recalculation mismatches, and routes findings to a **human review sheet** that shows the page image next to every value. Only reviewer-confirmed data goes on to gmp_stats. | 20 synthetic pages: 105/120 numeric fields read exactly; 0 fields that needed a human were missed ([analysis report](gmp-ai-skills/tools/br_ocr/output/analysis_report.md)) |
+
+br_ocr revision history: v1 (single read) misread 48.9 as 43.9 with high confidence and let it pass. v2 added a second independent read and a wider yield cross-check, which closed that gap. **OCR confidence alone was not a safe gate.** (Synthetic data and a small sample: these numbers show the method, not real-world performance.)
+
+### 2. Agents
+
+| Agent | Role |
+|---|---|
+| [**guideline-monitor**](gmp-ai-skills/agents/guideline-monitor.md) | Tracks EU, PIC/S, ICH, FDA and MFDS revisions by stage (concept paper / draft / adopted / in force). Facts come only from issuing-body originals; secondary sources are marked "verify". |
+| [**sop-gap-analyzer**](gmp-ai-skills/agents/sop-gap-analyzer.md) | Compares revised requirements with site SOPs, VMP and templates clause by clause, and tabulates gap, risk (High/Medium/Low), action and owner. Site documents are read locally only. |
+| [**critic**](gmp-ai-skills/agents/critic.md) | Independent reviewer that checks both outputs line by line against the originals for unsupported figures, draft-vs-in-force confusion and overstatement. Returns PASS or REWORK and never edits. |
+
+In practice: 7 recent revisions and concept papers compared with 5 site documents; 18 items reviewed, 12 gaps found (High 4 / Medium 7 / Low 1). Site documents and detailed results are not published.
+
+### 3. Skills (Claude SKILL.md)
+
+| Skill | Use |
+|---|---|
+| gmp-stats-engine | Picks the statistical method, runs gmp_stats and quotes the JSON output as is. The model never computes numbers itself. |
+| br-ocr-review | Runs the handwritten BR OCR review pipeline within a defined intended use (non-critical support, human confirmation). |
+| gmp-process-spc | Interpretation rules for SPC, capability and CPV, with JMP menu paths. |
+| gmp-csv-assessment | Computerized system validation planning based on GAMP 5, Annex 11 and 21 CFR Part 11. |
+| gmp-deviation-capa | Root cause analysis (5-Why, fishbone, FTA) and CAPA effectiveness checks. |
+| gmp-guideline-mentor | Guideline clause commentary: background → requirement → practice → judgement → interview questions. |
+| gmp-wiki | Builds a cumulative knowledge base from guideline originals and development documents (concept papers, etc.). |
+| reg-change-briefing | Revision briefings with timeline, cause chain, impact matrix and CDMO cases. |
+| santa-method-gmp | Two independent reviewers check a document against the same criteria; both must pass. |
+| floorplan-3d-ppt | Turns storage and chamber floor plans into 3D isometric temperature-mapping sensor layouts in PowerPoint. |
+
+### 4. Validation status and limits
+- Nothing in this folder is validated for GMP use. Using gmp_stats for GMP decisions requires a defined intended use and CSV (GAMP 5 Category 5). Until then, use it for trending and investigation support, and reconcile decision values with a validated tool such as JMP.
+- br_ocr never writes into a GMP record. Real company records stay in company-approved systems and AI tools.
+- Skills built on a former employer's internal forms are not published.
+
+### References
+- EU GMP Annex 22, Annex 11 and Chapter 4 drafts (EC and PIC/S consultation, July 2025); EMA multistakeholder workshop report EMA/156789/2026
+- PIC/S PI 006-4 (in force 1 Oct 2026), PI 058-1; ICH Q1 (Step 4, 17 Nov 2026), ICH Q1E
+- Agarwal et al., arXiv:2601.04368 (BMR structuring, layered validation, human in the loop); IJIDeM 2026, doi:10.1007/s12008-026-02513-9 (industrial handwriting recognition: confidence is not enough, human validation needed)
+
+Author: Kim Namhyeok
